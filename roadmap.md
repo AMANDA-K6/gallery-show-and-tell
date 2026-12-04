@@ -1,4 +1,6 @@
 # Portfolio roadmap
+- [x] Configure and test hosting compatibility for Vercel without changing portfolio content.
+- [ ] Verify the production Vercel URL after redeployment (requires Amanda's Vercel project settings and deployment).
 - [x] Recreate the reference layout and visual design.
 - [x] Add portrait, artwork and case-study imagery.
 - [x] Verify navigation, project details, contact and narrow-screen layout.

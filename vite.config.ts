@@ -4,6 +4,7 @@ import viteReact from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
 import tsConfigPaths from "vite-tsconfig-paths";
+import { getDeploymentConfig } from "./deployment.config";
 
 export default defineConfig(({ command }) => ({
   plugins: [
@@ -13,6 +14,6 @@ export default defineConfig(({ command }) => ({
       server: { entry: "server" },
     }),
     viteReact(),
-    ...(command === "build" ? [nitro({ defaultPreset: "cloudflare-module", output: { dir: "dist", serverDir: "dist/server", publicDir: "dist/public" } })] : []),
+    ...(command === "build" ? [nitro(getDeploymentConfig(process.env))] : []),
   ],
 }));

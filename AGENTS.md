@@ -1,3 +1,4 @@
 - Keep the portfolio as one home route with section-anchor navigation because it is a continuous editorial experience.
 - Define portfolio styling through semantic tokens and named styles in the global stylesheet to preserve the reference design consistently.
 - Use local generated portfolio media as demonstration assets until the owner supplies original photography and work.
+- Select hosting output through deployment.config.ts: Vercel owns its preset paths, while Lovable keeps dist and a conditional asset copy, so either host can serve the same portfolio.
